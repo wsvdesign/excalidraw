@@ -27,3 +27,11 @@ dev-dist
 html
 meta*.json
 .claude
+
+# team process files (not part of the project repo)
+/AGENTS.md
+/scripts/mercator.py
+/scripts/chronicle.sh
+/.github/workflows/mercator_workflow.yml
+/drafts/
+/regression-sheets/
