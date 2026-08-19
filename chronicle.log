@@ -1,0 +1,5 @@
+2026-08-17T00:33:55Z	setup	nvm_migration	Moved Node from /usr/local to nvm (v24.19.0) to fix EACCES on corepack enable
+2026-08-19T21:47:01Z	jiro	issue_repro	Confirmed CodeSandbox contribution workflow dead (deprecated April 1 2026, EOL July 1 2026) for #11761
+2026-08-19T21:47:52Z	jiro	fix_committed	docs: remove obsolete CodeSandbox contribution workflow (95e31897)
+2026-08-19T21:48:24Z	jiro	pr_opened	PR #11917 opened against excalidraw/excalidraw, fixes #11761
+2026-08-19T21:49:01Z	jiro	chore_committed	gitignore team process files (402ce68b) on chore/gitignore-team-process-files

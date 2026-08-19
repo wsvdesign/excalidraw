@@ -35,3 +35,6 @@ meta*.json
 /.github/workflows/mercator_workflow.yml
 /drafts/
 /regression-sheets/
+
+# exception: back up chronicle.log on this branch despite the *.log rule above
+!/chronicle.log
